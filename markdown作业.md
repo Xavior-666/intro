@@ -5,8 +5,6 @@
 - **民族**：汉族
 - **出生日期**：2005.12.21
 - **政治面貌**：共青团员
-- **联系电话**：16621721968
-- **电子邮箱**：23301050204@m.fudan.edu.cn
 - **性格特质**：外向开朗（E人），擅长团队协作，乐于沟通交流
 - **兴趣爱好**：唱歌、旅行、美食探索
 
@@ -114,4 +112,5 @@ graph TD
 ---
 <div style="text-align:center; margin-top:30px; padding:10px; background-color:#f8f8f8; border-radius:4px;">
   <p style="color:#718096; margin:0;">© 2026iGEM 高显昊 - 个人自我介绍</p>
+
 </div>
